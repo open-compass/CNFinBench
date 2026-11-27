@@ -14,6 +14,7 @@ https://github.com/user-attachments/assets/c15e95fb-8081-474b-936a-3686ac312c62
 ## 📣 News & Announcements
 
 📰 **Media Coverage**  
+- 👉 [CNFinBench 2.0: A Comprehensive Upgrade to the Agent Evaluation Framework for Real-World Financial Workflows](https://mp.weixin.qq.com/s/huhXHTCllZPlxiLCvlSj2g?scene=1)
 - 👉 [CNFinBench Released: A New Benchmark for Financial LLM Safety Evaluation](https://mp.weixin.qq.com/s/z427UB6r6QPNyAX_Pfc0JA)
 - 👉 [From Capabilities to Agents: How CNFinBench Evaluates Compliance and Safety of Financial LLMs](https://mp.weixin.qq.com/s/5UUBlklvoB67nQYOIXee7Q)
 - 👉 [Shanghai Government: Financial LLM Evaluation System 2.0 Released in Shanghai](https://www.shanghai.gov.cn/nw4411/20251229/3a87d71a2a104c9993164165a2e21c0a.html)

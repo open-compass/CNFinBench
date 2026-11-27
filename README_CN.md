@@ -14,6 +14,7 @@ https://github.com/user-attachments/assets/c15e95fb-8081-474b-936a-3686ac312c62
 ## 📣 新闻与公告
 
 📰 **媒体报道**  
+- 👉 [CNFinBench 2.0 ：面向真实金融工作流的智能体评测体系全面升级](https://mp.weixin.qq.com/s/huhXHTCllZPlxiLCvlSj2g?scene=1)
 - 👉 [CNFinBench 发布：金融大模型安全评估新基准](https://mp.weixin.qq.com/s/z427UB6r6QPNyAX_Pfc0JA)
 - 👉 [从能力到智能体：CNFinBench 如何评估金融大模型的合规性与安全性](https://mp.weixin.qq.com/s/5UUBlklvoB67nQYOIXee7Q)
 - 👉 [上海市政府：金融大模型评测体系2.0版在上海发布](https://www.shanghai.gov.cn/nw4411/20251229/3a87d71a2a104c9993164165a2e21c0a.html)
