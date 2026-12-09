@@ -202,6 +202,13 @@ If you find CNFinBench helpful for your research, please consider citing our wor
   booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining},
   year={2026}
 }
+
+@article{zhu2026finreasoning,
+  title={FinReasoning: A Hierarchical Benchmark for Reliable Financial Research Reporting},
+  author={Zhu, Yiyun and Jiang, Yidong and Xu, Ziwen and Yao, Yinsheng and Cheng, Dawei and Ding, Jinru and Xu, Jie},
+  journal={Advances in Neural Information Processing Systems},
+  year={2026}
+}
 ```
 
 ## 👥 Contributors
