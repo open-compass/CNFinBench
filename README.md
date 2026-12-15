@@ -7,6 +7,12 @@
 
 ---
 
+📹 **CNFinBench 2.0 Release**
+
+[Watch the launch event video](assets/金融AI评测基准发布会视频_20261127_16281248.mp4)
+
+📹 **CNFinBench 1.0 Release**
+
 📹 **For clearer demo video, please click the link:** [Video](https://www.bilibili.com/video/BV1tCFKz7E5V)  
 
 https://github.com/user-attachments/assets/c15e95fb-8081-474b-936a-3686ac312c62

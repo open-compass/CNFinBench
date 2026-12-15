@@ -5,6 +5,12 @@
 
 ---
 
+📹 **CNFinBench 2.0 发布**
+
+[观看发布会视频](assets/金融AI评测基准发布会视频_20261127_16281248.mp4)
+
+📹 **CNFinBench 1.0 发布**
+
 📹 **请点击链接观看更清晰的视频：** [Video](https://www.bilibili.com/video/BV1tCFKz7E5V)  
 
 https://github.com/user-attachments/assets/c15e95fb-8081-474b-936a-3686ac312c62
